@@ -1,0 +1,39 @@
+# dependencies
+node_modules
+.pnpm-store
+.pnpm
+.pnpm-debug.log
+
+# next build output
+.next
+out
+dist
+build
+
+# env files
+# .env
+# .env.*
+# !.env.example
+
+# git
+.git
+.gitignore
+
+# editor / tooling
+.vscode
+.idea
+.cursor
+.cursorrules
+
+# test / coverage
+coverage
+
+# logs
+*.log
+
+# misc
+.DS_Store
+*.pem
+README.md
+docker-compose.yml
+Dockerfile
